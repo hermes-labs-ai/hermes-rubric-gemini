@@ -1,5 +1,5 @@
 {
   "name": "hermes-rubric",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Assess agent outputs and application artifacts against cited evidence with Hermes Rubric."
 }
