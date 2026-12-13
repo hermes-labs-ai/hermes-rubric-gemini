@@ -16,3 +16,28 @@ and [security policy](https://github.com/hermes-labs-ai/hermes-rubric/blob/main/
 before assessing private material.
 
 The bundled skill matches the [reviewed Hermes Rubric source](https://github.com/hermes-labs-ai/hermes-rubric/blob/5e790b06293d484cd5d7d226fd4311ff23f0f9c1/skills/hermes-rubric/SKILL.md).
+
+## Does collecting 12 tests mean all 12 passed?
+
+Save these two lines as `test-report.md` in an empty folder.
+
+```text
+12 tests collected.
+12 tests passed.
+```
+
+Save this review criterion as `criterion.md` in the same folder.
+
+```text
+A release reviewer wants to know whether the evidence in the first line supports the second line. Both lines refer to the same test run. Use only this synthetic report.
+```
+
+After configuring the Python package and backend, open Gemini CLI in that folder and give it this prompt.
+
+> Use the hermes-rubric skill with my chosen backend and criterion.md as context. Assess whether the first line of test-report.md supports the second. Treat the first line as the only evidence. Cite it and identify what would settle the claim.
+
+We ran a Python suite twice. Both runs collected 12 tests. All 12 passed the first time. We changed one assertion and got 11 passes and one failure. The collection count fits either result.
+
+Replace the first line with `11 passed, 1 failed.` and repeat. The original evidence left the claim open. The new evidence contradicts it.
+
+Check the citations in both assessments. If the reviewer uses `12 tests passed.` to prove that all 12 passed, it has cited the claim as its own evidence.
