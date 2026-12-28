@@ -15,7 +15,9 @@ backend. Review the
 and [security policy](https://github.com/hermes-labs-ai/hermes-rubric/blob/main/SECURITY.md)
 before assessing private material.
 
-The bundled skill matches the [reviewed Hermes Rubric source](https://github.com/hermes-labs-ai/hermes-rubric/blob/5e790b06293d484cd5d7d226fd4311ff23f0f9c1/skills/hermes-rubric/SKILL.md).
+The bundled skill follows the [reviewed Hermes Rubric source](https://github.com/hermes-labs-ai/hermes-rubric/blob/5e790b06293d484cd5d7d226fd4311ff23f0f9c1/skills/hermes-rubric/SKILL.md).
+Its links to the scoring code and plugin protocol point to Hermes Rubric 1.3.2
+so you can open them without a local copy of the Python repository.
 
 ## Does collecting 12 tests mean all 12 passed?
 
